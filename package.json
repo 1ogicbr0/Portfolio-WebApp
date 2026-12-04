@@ -1,0 +1,7 @@
+{
+  "name": "shehryaar-portfolio",
+  "private": true,
+  "scripts": {
+    "build": "rm -rf build && mkdir build && cp -R index.html img build/"
+  }
+}
